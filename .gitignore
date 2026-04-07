@@ -1,0 +1,6 @@
+/.env
+/run_tests.py
+/test_api.py
+/test_logs.txt
+/venv
+/__pycache__
